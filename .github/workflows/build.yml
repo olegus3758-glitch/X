@@ -18,6 +18,7 @@ jobs:
             ZIP_FILE=$(ls -1 *.zip | head -n 1)
             unzip -o "$ZIP_FILE"
           fi
+          sed -i 's/Typeface.NORMAL/Typeface.DEFAULT/g' app/src/main/java/com/smartkey/keyboard/MainActivity.kt
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
